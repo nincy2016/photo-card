@@ -1,0 +1,29 @@
+# 依赖目录
+node_modules/
+
+# 前端构建产物
+dist/
+
+# Rust 构建产物
+src-tauri/target/
+
+# 日志与临时文件
+*.log
+.DS_Store
+*.swp
+*.swo
+
+# 编辑器目录
+.vscode/
+.idea/
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# Tauri 生成的 schema（cargo check 时生成）
+src-tauri/gen/
+
+# package-lock.json 应提交（用于 npm ci）
+# Cargo.lock 应提交（用于 CI 复现构建）
