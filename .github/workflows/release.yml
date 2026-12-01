@@ -67,13 +67,14 @@ jobs:
           workspaces: src-tauri
 
       # Linux 需要 WebKitGTK 等系统依赖（Tauri 在 Linux 下的渲染层）
+      # 注意：libappindicator3-dev 与 libayatana-appindicator3-dev 冲突，只装其中一个
+      # Tauri 2 优先用 ayatana 版本（更新的 fork）
       - name: Install Linux dependencies
         if: matrix.platform == 'ubuntu-22.04'
         run: |
           sudo apt-get update
           sudo apt-get install -y \
             libwebkit2gtk-4.1-dev \
-            libappindicator3-dev \
             librsvg2-dev \
             patchelf \
             libsoup-3.0-dev \
