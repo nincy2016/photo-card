@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "证件照合成制作",
+  "productName": "photo-card",
   "version": "1.0.0",
   "identifier": "com.photocard.desktop",
   "build": {
@@ -52,7 +52,7 @@
         "languages": ["SimpChinese"],
         "displayLanguageSelector": false,
         "compression": "lzma",
-        "startMenuFolder": "证件照合成制作"
+        "startMenuFolder": "photo-card"
       },
       "webviewInstallMode": {
         "type": "embedBootstrapper",
