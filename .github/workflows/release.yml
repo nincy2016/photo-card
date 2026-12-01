@@ -88,7 +88,7 @@ jobs:
       - name: Build Tauri app
         uses: tauri-apps/tauri-action@v0
         env:
-          GITHUB_TOKEN: ${{ *s.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           args: --target ${{ matrix.target }}
 
@@ -131,4 +131,4 @@ jobs:
             artifacts/**/*.zip
           generate_release_notes: true
         env:
-          GITHUB_TOKEN: ${{ *s.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
